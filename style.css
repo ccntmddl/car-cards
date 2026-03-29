@@ -1,0 +1,192 @@
+/* СТИЛІ СКИДАННЯ ДЛЯ КОЖНОГО ПРОЕКТУ */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+hr,
+body {
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-weight: 400;
+}
+
+ul,
+ol {
+    margin: 0;
+    padding-left: 0;
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.5s ease-in-out;
+}
+
+
+ins {
+    text-decoration: none;
+}
+
+button {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+}
+
+/* ЗАВЕРШЕННЯ СТИЛІВ СКИДАННЯ ДЛЯ КОЖНОГО ПРОЕКТУ */
+:root {
+    --Bright-orange: hsl(31, 77%, 52%);
+    --Dark-cyan: hsl(184, 100%, 22%);
+    --Very-dark-cyan: hsl(179, 100%, 13%);
+}
+
+.big-shoulders {
+    font-family: "Big Shoulders", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.lexend-deca {
+    font-family: "Lexend Deca", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* min-height: 100vh; */
+    padding-block: 170px 130px;
+    
+}
+
+section {
+    display: flex;
+    flex-direction: row;
+    /* align-items: stretch; */
+    /* align-items: center; */
+    align-items: start;
+    max-width: 920px;
+    min-height: 500px;
+    /* background-color: lightsteelblue; */
+    border-radius: 8px;
+    overflow: hidden;
+
+}
+
+article {
+    width: 307px;
+    height: 500px;
+    /* border: 1px solid black; */
+    padding: 48px;
+}
+
+article img {
+    margin-bottom: 35px;
+}
+
+article h2 {
+    font-size: 40px;
+    line-height: 48px;
+    text-transform: uppercase;
+    color: #F2F2F2;
+    margin-bottom: 25px;
+}
+
+article p {
+    font-size: 15px;
+    line-height: 25px;
+    color: #FFFFFF;
+    mix-blend-mode: normal;
+    opacity: 0.75;
+    margin-bottom: 83px;
+}
+
+.sedans {
+    background-color: var(--Bright-orange);
+}
+
+.suvs {
+    background-color: var(--Dark-cyan);
+}
+
+.luxury {
+    background-color: var(--Very-dark-cyan);
+}
+
+button {
+    background: #F2F2F2;
+    border-radius: 25px;
+    width: 146px;
+    height: 48px;
+    /* border-color: #FFFFFF; */
+    border: transparent solid 2px;
+    font-size: 15px;
+    line-height: 25px;
+    /* margin-bottom: 48px; */
+
+}
+
+.orange {
+    color: var(--Bright-orange);
+}
+
+.dark-cyan {
+    color: var(--Dark-cyan);
+}
+
+.very-dark-cyan {
+    color: var(--Very-dark-cyan);
+}
+
+button:hover {
+    background: none;
+    transition: all 0.4s ease-in;
+    color: #F2F2F2;
+    border: #F2F2F2 solid 2px;
+    cursor: pointer;
+}
+
+@media (max-width:1000px) {
+    body {
+        padding-block: 88px;
+        align-items: start;
+    }
+
+    section {
+        flex-direction: column;
+        /* overflow: visible; */
+    }
+
+    article {
+        width: 327px;
+        height: 442px;
+    }
+
+    article p {
+        margin-bottom: 25px;
+    }
+
+
+}
+
+
+
